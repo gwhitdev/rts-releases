@@ -62,27 +62,35 @@ def make_feed(releases, issues):
                        ensure_ascii=False, indent=2) + "\n").encode()
 
 
-def published_releases():
+def news_sources():
     owner, repo = os.environ["GITHUB_REPOSITORY"].split("/")
     query = """query($owner:String!, $name:String!) {
       repository(owner:$owner,name:$name) {
         releases(first:100,orderBy:{field:CREATED_AT,direction:DESC}) {
           nodes {id:databaseId name tag_name:tagName body:description published_at:publishedAt draft:isDraft}
         }
+        issues(first:100,states:[OPEN],labels:["launcher-news"],orderBy:{field:CREATED_AT,direction:DESC}) {
+          nodes {number title body state author_association:authorAssociation created_at:createdAt}
+        }
       }
     }"""
     result = subprocess.run(["gh", "api", "graphql", "-f", "query=" + query,
                              "-f", "owner=" + owner, "-f", "name=" + repo],
                             capture_output=True, check=True, encoding="utf-8")
-    return json.loads(result.stdout)["data"]["repository"]["releases"]["nodes"]
+    repository = json.loads(result.stdout)["data"]["repository"]
+    issues = repository["issues"]["nodes"]
+    for issue in issues:
+        issue["state"] = issue["state"].lower()
+        # The query only returns open issues carrying this exact label.
+        issue["labels"] = [{"name": "launcher-news"}]
+    return repository["releases"]["nodes"], issues
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--publish", action="store_true")
     args = parser.parse_args()
-    releases = published_releases()
-    issues = api("issues?state=open&labels=launcher-news&sort=created&direction=desc&per_page=100")
+    releases, issues = news_sources()
     content = make_feed(releases, issues)
     if not args.publish:
         print(content.decode())
