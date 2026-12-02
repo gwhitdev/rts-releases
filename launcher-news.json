@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-466647170",
+      "date": "2026-12-02",
+      "title": "Jungle War Machines 1.1.0-alpha.1 (Alpha)",
+      "body": "The game now displays 1.1.0-alpha.1 in the menu and window title.\n\nOpen Settings → Open Updates to choose Alpha releases and read Latest news. Release notes and announcements refresh when the launcher opens and every five minutes while it runs. The last downloaded news is available offline.\n\nTo upgrade an existing installation, run the Windows x64 MSI and choose Upgrade. Setup 1.1.1 includes optional Desktop and Start menu shortcuts, a launch-on-finish option, and maintenance options for reinstalling or uninstalling. Players with a previous launcher can use this MSI to get Alpha channel selection and launcher news.\n\nThis Alpha carries forward the operations and gameplay from preview 0.8.1-dev.158, including the helicopter landing indicators.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
+    },
+    {
       "id": "release-466628633",
       "date": "2026-12-02",
       "title": "Jungle War Machines 0.8.1-dev.158 (Preview)",
@@ -78,6 +84,7 @@
     "v0.8.0-rc.9",
     "v0.8.0-rc.9.1",
     "v0.8.1-dev.157",
-    "v0.8.1-dev.158"
+    "v0.8.1-dev.158",
+    "v1.1.0-alpha.1"
   ]
 }
