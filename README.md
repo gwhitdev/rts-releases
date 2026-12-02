@@ -22,3 +22,9 @@ Jungle War Machines is a single-player real-time strategy game for Windows. Comm
 Open **Settings → Open Updates** in the game. Choose **Preview / test releases** and click **Check now**. If automatic downloads are off, click **Download**. Close the game before applying the update.
 
 [Release notes and previous versions](https://github.com/gwhitdev/rts-releases/releases)
+
+## Launcher news
+
+Open **Settings → Open Updates → Latest news** to read release notes and announcements. The launcher checks when it opens and every five minutes while running. The most recently downloaded news stays available offline.
+
+Maintainers can [post an announcement](https://github.com/gwhitdev/rts-releases/issues/new?labels=launcher-news) by opening a labeled issue with a title and message. Edit the issue to revise the announcement. Close it to withdraw it. Publishing or editing a GitHub release updates its news item automatically. The [news worker](https://github.com/gwhitdev/rts-releases/actions/workflows/launcher-news.yml) also checks every six hours and can be run manually.
