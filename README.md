@@ -2,7 +2,7 @@
 
 Jungle War Machines is a single-player real-time strategy game for Windows. Command infantry, recon walkers and Huey helicopters across four jungle operations.
 
-**[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v0.8.1-dev.157/Jungle-War-Machines-0.8.1-dev.157-x64-setup-1.1.0.msi)** · Game preview **0.8.1-dev.157** · Setup **1.1.0**
+**[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v1.1.0-alpha.1/Jungle-War-Machines-1.1.0-alpha.1-x64-setup-1.1.1.msi)** · Game **1.1.0-alpha.1** · Setup **1.1.1**
 
 ## Install and play
 
@@ -19,7 +19,7 @@ Jungle War Machines is a single-player real-time strategy game for Windows. Comm
 
 ## Update an existing installation
 
-Open **Settings → Open Updates** in the game. Choose **Preview / test releases** and click **Check now**. If automatic downloads are off, click **Download**. Close the game before applying the update.
+Run the MSI and choose **Upgrade** to get the current launcher. Open **Settings → Open Updates** in the game, choose **Alpha releases**, and click **Check now**. If automatic downloads are off, click **Download**. Close the game before applying the update. Choose **Preview / test releases** for development, beta and release-candidate builds, or **Stable releases** for final releases.
 
 [Release notes and previous versions](https://github.com/gwhitdev/rts-releases/releases)
 
