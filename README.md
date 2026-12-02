@@ -1,15 +1,24 @@
-# RTS Releases
+# Jungle War Machines
 
-Public Windows x64 releases and auto-update manifests for RTS (`stable` and `prerelease` channels).
+Jungle War Machines is a single-player real-time strategy game for Windows. Command infantry, recon walkers and Huey helicopters across four jungle operations.
 
-## Installation & Updates (All Windows x64 PCs — Desktop & Laptop)
+**[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v0.8.1-dev.157/Jungle-War-Machines-0.8.1-dev.157-x64-setup-1.1.0.msi)** · Game preview **0.8.1-dev.157** · Setup **1.1.0**
 
-Starting with `0.8.0-rc.7`, **one unified Windows x64 ZIP** (`Rts-<version>-Windows-x64.zip`, containing `Rts.exe`, `Rts.pck`, `Play RTS.cmd`, and `RtsUpdater.exe`) serves both desktop and laptop PCs:
+## Install and play
 
-1. Download `Rts-<version>-Windows-x64.zip` from [Releases](https://github.com/gwhitdev/rts-releases/releases) and extract it to a folder.
-2. Run `Play RTS.cmd` (or `RtsUpdater.exe`) to launch and check for updates on your chosen channel (`stable` or `prerelease`).
+1. Run the MSI and choose **Install**. Select the Start menu or desktop shortcut you want.
+2. On the final screen, select **Run Jungle War Machines** and click **Finish**. Use your shortcut the next time you play.
+3. In the game, choose **Operations**, select a mission and click **Open operation**.
 
-## Migrating from Legacy Embedded Laptop Builds (`0.8.0-rc.6` and earlier)
+| Operation | Objective |
+| --- | --- |
+| The Broken Frontier | Explore from the firebase with a recon walker and infantry. Use your engineer to repair the damaged bridge. |
+| Forward Operating Base | Build defenses at the base and bring the missing scout home. |
+| Across the Ford | Lead an infantry section across the river and clear the patrol on the east bank. |
+| Valkyrie Flight | Pick up a downed aviator by Huey and fly him back to the offshore patrol boat. |
 
-- Earlier `Rts-*-Laptop-Windows-x64.zip` (`Rts-Laptop.exe`) releases are preserved untouched for immutability, but will not auto-upgrade to the unified package.
-- To migrate: download and extract the unified `Rts-<version>-Windows-x64.zip` into a fresh folder and launch via `Play RTS.cmd`. Your `user://` saves, settings, and imported `.rtsmap` maps in `%APPDATA%` are preserved automatically.
+## Update an existing installation
+
+Open **Settings → Open Updates** in the game. Choose **Preview / test releases** and click **Check now**. If automatic downloads are off, click **Download**. Close the game before applying the update.
+
+[Release notes and previous versions](https://github.com/gwhitdev/rts-releases/releases)
