@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "posts": [
+    {
+      "id": "release-466429205",
+      "date": "2026-12-02",
+      "title": "Jungle War Machines 0.8.1-dev.157 (Preview)",
+      "body": "Download Jungle War Machines for Windows x64 · Setup 1.1.0\n\nThis preview adds a command ring for giving orders on the battlefield. The orders depend on the unit you select. A rifleman, for example, can throw a grenade from the Fire menu.\n\nOn The Broken Frontier, the game can pause briefly the first time a unit plots a route.\nFirst time playing\n\nRun the installer and choose Install. On the final screen, select Run Jungle War Machines and click Finish. Open Operations to choose your mission.\nAlready playing\n\nIn Jungle War Machines, open Settings → Open Updates, choose Preview / test releases, and click Check now. If automatic downloads are off, click Download. Close the game before applying the update."
+    },
+    {
+      "id": "release-448694218",
+      "date": "2026-11-17",
+      "title": "RTS 0.8.0-rc.11 (Dev Preview)",
+      "body": "Windows x64 development preview from the Hub-merged game source. Includes the six merged runtime refactor stages. Packaged menu and Ridgeline launch checks passed. The 60-unit performance follow-up and River Front picker integration are still in development. Existing unified installations can update through the Preview channel."
+    },
+    {
+      "id": "release-446489777",
+      "date": "2026-11-16",
+      "title": "RTS 0.8.0-rc.10 (unified prerelease)",
+      "body": "RTS 0.8.0-rc.10 (Unified Windows x64 Prerelease)\n\nOne Windows x64 package for both desktop and laptop PCs (Rts.exe + Rts.pck + RtsUpdater.exe).\nWhat's New Since 0.8.0-rc.9.1\n- River Front / Rivers & Bridges (TASK-161D0): Added 512 m river/bridge terrain, water/bridge assets, tactical river-crossing support, and runtime validation.\n- GPU Gems 3 / Crytek Foliage & Grass Wind (TASK-3508E): Added shared wind field (wind_field.gd, wind_common.gdshaderinc) driving dynamic foliage and grass vertex wind animation.\n- *(Includes all 0.8.0-rc.9.1 updates: TASK-D13E8 Playable Atmosphere, TASK-E327A movement polish, TASK-109AE engineer construction allocation, and TASK-55AC2 spline mark-out construction.)*\nInstall & Update Instructions\n- Existing 0.8.0-rc.7 – 0.8.0-rc.9.1 installs: Launch Play RTS.cmd (or Play RTS.cmd --updates) — RtsUpdater.exe will detect and stage v0.8.0-rc.10 on the Preview channel.\n- Fresh download: Download Rts-0.8.0-rc.10-Windows-x64.zip, extract the full folder, and launch Play RTS.cmd (or RtsUpdater.exe).\n- Legacy Rts-Laptop.exe installs: Perform a one-time manual download of Rts-0.8.0-rc.10-Windows-x64.zip into a new folder (saves, settings, and imported maps stay in place).\nVerification\n- test_version.ps1: 32/32 passed\n- verify_hub.ps1: 9/9 suites passed\n- Packaged Rts.exe smoke routes (setup, ridgeline, training, battlefield, terrain, lifeline): 6/6 passed (exit=0, errs=0)\n- new_release_manifest.ps1: extraction, PE version (0.8.0.0), forward-slash ZIP (18 ent…"
+    },
+    {
+      "id": "release-446419174",
+      "date": "2026-11-15",
+      "title": "RTS 0.8.0-rc.9.1 (unified prerelease)",
+      "body": "RTS 0.8.0-rc.9.1 (Unified Windows x64 Prerelease)\n\nOne Windows x64 package for both desktop and laptop PCs (Rts.exe + Rts.pck + RtsUpdater.exe).\nWhat's Included on main Since 0.8.0-rc.8\n- Playable Atmosphere Integration (TASK-D13E8): Integrated dynamic atmosphere, time-of-day, and weather behavior into playable missions.\n- Movement & Formation Polish (TASK-E327A): Smoother unit movement, steering, and formation transitions.\n- Engineer Construction Allocation (TASK-109AE): Engineers can be allocated to build field structures during operations.\n- Spline Mark-Out Construction (TASK-55AC2): Interactive spline mark-out construction tools and HUD support.\n- *(Note: TASK-3508E wind field shaders and TASK-161D0 512 m rivers/bridges remain unmerged in slots for 0.8.0-rc.10.)*\nInstall & Update Instructions\n- Existing 0.8.0-rc.7 / 0.8.0-rc.8 / 0.8.0-rc.9 installs: Launch Play RTS.cmd (or Play RTS.cmd --updates) — RtsUpdater.exe will detect and stage v0.8.0-rc.9.1 on the Preview channel.\n- Fresh download: Download Rts-0.8.0-rc.9.1-Windows-x64.zip, extract the full folder, and launch Play RTS.cmd (or RtsUpdater.exe).\n- Legacy Rts-Laptop.exe installs: Perform a one-time manual download of Rts-0.8.0-rc.9.1-Windows-x64.zip into a new folder (saves, settings, and imported maps stay in place).\nVerification\n- test_version.ps1: 32/32 passed\n- verify_hub.ps1: 9/9 suites passed\n- Packaged Rts.exe smoke routes (setup, ridgeline, training, battlefield, terrain, lifeline): 6/6 passed (exit=0, errs=0…"
+    },
+    {
+      "id": "release-445521914",
+      "date": "2026-11-14",
+      "title": "RTS 0.8.0-rc.9 (unified prerelease)",
+      "body": "RTS 0.8.0-rc.9 (Unified Windows x64 Prerelease)\n\nOne Windows x64 package for both desktop and laptop PCs (Rts.exe + Rts.pck + RtsUpdater.exe).\nWhat's New Since 0.8.0-rc.8\n- Playable Atmosphere Integration (TASK-D13E8): Integrated dynamic atmosphere, time-of-day, and weather behavior into playable missions.\n- Movement & Formation Polish (TASK-E327A): Smoother unit movement, steering, and formation transitions.\n- Engineer Construction Allocation (TASK-109AE): Engineers can be allocated to build field structures during operations.\n- Spline Mark-Out Construction (TASK-55AC2): Interactive spline mark-out construction tools and HUD support.\n- *(Note: TASK-161D0 512 m rivers/bridges is deferred to 0.8.0-rc.10.)*\nInstall & Update Instructions\n- New installs: Download Rts-0.8.0-rc.9-Windows-x64.zip, extract the full folder, and launch Play RTS.cmd (or RtsUpdater.exe).\n- Existing 0.8.0-rc.7 / 0.8.0-rc.8 installs: RtsUpdater.exe will automatically detect and stage this update on the Preview channel, or use Play RTS.cmd --updates.\n- Legacy Rts-Laptop.exe installs: Perform a one-time manual download of Rts-0.8.0-rc.9-Windows-x64.zip into a new folder (saves, settings, and imported maps stay in place).\nVerification\n- test_version.ps1: 32/32 passed\n- test.ps1: passed\n- Packaged Rts.exe smoke routes (setup, ridgeline, training, battlefield, terrain, lifeline): 6/6 passed (exit=0, errs=0)\n- new_release_manifest.ps1: extraction, PE version (0.8.0.0), and SHA-256 verification passed"
+    },
+    {
+      "id": "release-444696307",
+      "date": "2026-11-13",
+      "title": "RTS 0.8.0-rc.8 (unified prerelease)",
+      "body": "RTS 0.8.0-rc.8 (unified Windows x64 prerelease)\n\n- Visuals Update: Combines ground PBR (TASK-F90B5), soldier PBR (TASK-96D5E), and jungle foliage PBR (TASK-4ECDF) into the unified Windows x64 package.\n- Single Windows x64 Package: One Rts-0.8.0-rc.8-Windows-x64.zip (Rts.exe, Rts.pck, Play RTS.cmd, RtsUpdater.exe, UPDATES.txt) serves both desktop and laptop PCs, paired with rts-update-desktop.json.\n- Verification: test_version.ps1 (32/32), test.ps1 integration (31/31), visual_ground_test.gd (23/23), visual_soldiers_test.gd (73/73), visual_foliage_test.gd (93/93), jungle_realism_runtime.gd (28/28), and all 6 packaged Rts.exe launch routes pass."
+    },
+    {
+      "id": "release-444572328",
+      "date": "2026-11-13",
+      "title": "RTS 0.8.0-rc.7 (unified prerelease)",
+      "body": "RTS 0.8.0-rc.7 (unified Windows x64 prerelease)\n\n- Single Windows x64 Package: One unified Rts-0.8.0-rc.7-Windows-x64.zip (Rts.exe, Rts.pck, Play RTS.cmd, RtsUpdater.exe, UPDATES.txt) serves both desktop and laptop PCs, paired with rts-update-desktop.json (retaining desktop updater protocol compatibility).\n- Migrating from Legacy Embedded Laptop Builds (Rts-Laptop.exe):\n  - Earlier 0.8.0-rc.5 / 0.8.0-rc.6 embedded laptop releases remain immutable and will not auto-upgrade to the unified package.\n  - Perform a one-time manual download and extraction of Rts-0.8.0-rc.7-Windows-x64.zip into a fresh folder and launch via Play RTS.cmd. Your user:// saves, settings, and imported .rtsmap maps in %APPDATA% are preserved automatically."
+    },
+    {
+      "id": "release-444491381",
+      "date": "2026-11-13",
+      "title": "RTS 0.8.0-rc.6 (prerelease)",
+      "body": "RTS 0.8.0-rc.6 prerelease (desktop & laptop x64) with native RtsUpdater.exe, F2 Map Workshop, portable .rtsmap import/export, and original jungle art."
+    },
+    {
+      "id": "release-444491083",
+      "date": "2026-11-13",
+      "title": "RTS 0.8.0-rc.5 (prerelease baseline)",
+      "body": "Updater-enabled prerelease baseline (desktop & laptop x64) for TASK-DEB6C verification."
+    }
+  ]
+}
