@@ -2,6 +2,18 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-466628633",
+      "date": "2026-12-02",
+      "title": "Jungle War Machines 0.8.1-dev.158 (Preview)",
+      "body": "Select one helicopter and move the pointer across the battlefield to check a landing site before issuing a move order.\n\n- The large ring shows the helicopter’s rotor span at the pointer. A green H marks a clear touchdown point. A red × identifies a blocked point and gives the reason, such as water under the skids or trees in the rotor path.\n- Smaller symbols mark nearby touchdown points. Outside friendly sight, the pointer reports that landing is unconfirmed.\n- In Forward Operating Base, right-click a clear point near the Forward Scout and let the Huey finish its descent. The scout boards automatically when the helicopter is in reach and has a free seat.\n\nExisting Windows installations can get this update through Settings → Open Updates on the Preview channel."
+    },
+    {
+      "id": "release-466610080",
+      "date": "2026-12-02",
+      "title": "Jungle War Machines Setup 1.1.0 Alpha 1",
+      "body": "Download the Windows x64 installer\n\nThis alpha is for Jungle War Machines Setup 1.1.0. It includes the 0.8.1-dev.157 game preview and supports offline installation. Players who already have setup 1.1.0 have the same installer.\n\nFor a first installation, choose Install. To replace setup 1.0.0, choose Upgrade. Select the Desktop and Start menu shortcuts you want. Both open the same game. Select Run Jungle War Machines on the final screen to play immediately. Choose a mission under Operations.\n\nReopening the same MSI offers Reinstall to restore files and change shortcuts, Uninstall to remove setup-owned files, and Upgrade to open the game updater. Saved games and settings stay in your Windows profile.\n\nThe MSI is unsigned. Its SHA-256 is 546c6733bb63ac33b01e382f161de1def290c7e45b9b4ca6cd09ab8a4b5e6bca."
+    },
+    {
       "id": "release-466429205",
       "date": "2026-12-02",
       "title": "Jungle War Machines 0.8.1-dev.157 (Preview)",
@@ -55,5 +67,17 @@
       "title": "RTS 0.8.0-rc.5 (prerelease baseline)",
       "body": "Updater-enabled prerelease baseline (desktop & laptop x64) for TASK-DEB6C verification."
     }
+  ],
+  "release_tags": [
+    "v0.8.0-rc.10",
+    "v0.8.0-rc.11",
+    "v0.8.0-rc.5",
+    "v0.8.0-rc.6",
+    "v0.8.0-rc.7",
+    "v0.8.0-rc.8",
+    "v0.8.0-rc.9",
+    "v0.8.0-rc.9.1",
+    "v0.8.1-dev.157",
+    "v0.8.1-dev.158"
   ]
 }
