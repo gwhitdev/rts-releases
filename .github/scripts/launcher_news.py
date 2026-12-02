@@ -4,6 +4,7 @@ import base64
 import json
 import os
 import re
+import subprocess
 import unicodedata
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -55,14 +56,32 @@ def make_feed(releases, issues):
             items.append((issue["created_at"], f'news-{issue["number"]}', issue["title"], body))
     posts = [{"id": key, "date": timestamp[:10], "title": limit(" ".join(plain(title).split()) or "Jungle War Machines update", 120),
               "body": limit(body, 1500)} for timestamp, key, title, body in sorted(items, reverse=True)[:20]]
-    return (json.dumps({"schema": 1, "posts": posts}, ensure_ascii=False, indent=2) + "\n").encode()
+    tags = sorted({r["tag_name"] for r in releases if not r["draft"] and r["published_at"]
+                   and re.fullmatch(r"v[0-9][a-zA-Z0-9.+-]{0,99}", r["tag_name"])})
+    return (json.dumps({"schema": 1, "posts": posts, "release_tags": tags},
+                       ensure_ascii=False, indent=2) + "\n").encode()
+
+
+def published_releases():
+    owner, repo = os.environ["GITHUB_REPOSITORY"].split("/")
+    query = """query($owner:String!, $name:String!) {
+      repository(owner:$owner,name:$name) {
+        releases(first:100,orderBy:{field:CREATED_AT,direction:DESC}) {
+          nodes {id:databaseId name tag_name:tagName body:description published_at:publishedAt draft:isDraft}
+        }
+      }
+    }"""
+    result = subprocess.run(["gh", "api", "graphql", "-f", "query=" + query,
+                             "-f", "owner=" + owner, "-f", "name=" + repo],
+                            capture_output=True, check=True, encoding="utf-8")
+    return json.loads(result.stdout)["data"]["repository"]["releases"]["nodes"]
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--publish", action="store_true")
     args = parser.parse_args()
-    releases = api("releases?per_page=50")
+    releases = published_releases()
     issues = api("issues?state=open&labels=launcher-news&sort=created&direction=desc&per_page=100")
     content = make_feed(releases, issues)
     if not args.publish:
