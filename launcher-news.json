@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-467898461",
+      "date": "2026-12-03",
+      "title": "Jungle War Machines 1.1.0-alpha.8 (Alpha)",
+      "body": "- The 90-second “Crunch” cue now opens the main menu and plays in the shared operation music rotation.\n- Valkyrie Flight keeps its Wagner opening and joins the shared rotation afterward.\n- Music starts at 15% for new players. Saved music levels still take precedence.\n\nKnown issue: The bundled Canopy Basin package is still rejected during import because some jungle dependencies are missing from the Windows build.\nFirst time playing\n\nUse the Windows installer on the Jungle War Machines download page, then follow the update steps below.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
+    },
+    {
       "id": "release-467892272",
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.7 (Alpha)",
@@ -106,6 +112,7 @@
     "v1.1.0-alpha.1",
     "v1.1.0-alpha.5",
     "v1.1.0-alpha.6",
-    "v1.1.0-alpha.7"
+    "v1.1.0-alpha.7",
+    "v1.1.0-alpha.8"
   ]
 }
