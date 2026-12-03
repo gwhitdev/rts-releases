@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-467892272",
+      "date": "2026-12-03",
+      "title": "Jungle War Machines 1.1.0-alpha.7 (Alpha)",
+      "body": "Engineers can now build the same field facilities in every operation. Select an engineer, choose a design, and pick a visible, reachable site. Engineers level workable slopes before construction. The placement preview explains what to change when a site is blocked.\n\nSquad assignment, patrol orders, and mobile contact reports now work across operations. Squad assignments and contact reports carry over when you save and reload. Passenger helicopters can land automatically at clear destinations, including during Valkyrie Flight. Gunships keep their explicit Land order.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
+    },
+    {
       "id": "release-467851200",
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.6 (Alpha)",
@@ -99,6 +105,7 @@
     "v0.8.1-dev.158",
     "v1.1.0-alpha.1",
     "v1.1.0-alpha.5",
-    "v1.1.0-alpha.6"
+    "v1.1.0-alpha.6",
+    "v1.1.0-alpha.7"
   ]
 }
