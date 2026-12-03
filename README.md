@@ -25,6 +25,14 @@ Run the MSI and choose **Upgrade** to get the current launcher. Open **Settings 
 
 [Release notes and previous versions](https://github.com/gwhitdev/rts-releases/releases)
 
+## Player support
+
+- [Ask a question in Q&A](https://github.com/gwhitdev/rts-releases/discussions/categories/q-a) for help with installing, updating or playing.
+- [Report a reproducible bug](https://github.com/gwhitdev/rts-releases/issues/new) with your game version, Windows version and the steps to reproduce it.
+- [Share an idea](https://github.com/gwhitdev/rts-releases/discussions/categories/ideas) or [browse the support hub](https://github.com/gwhitdev/rts-releases/discussions).
+
+[Start here for Jungle War Machines support](https://github.com/gwhitdev/rts-releases/discussions/1). Posts are public. Check logs and screenshots for personal details before sharing.
+
 ## Launcher news
 
 Open **Settings → Open Updates → Latest news** to read release notes and announcements. The launcher checks when it opens and every five minutes while running. The most recently downloaded news stays available offline.
