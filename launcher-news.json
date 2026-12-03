@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-467851200",
+      "date": "2026-12-03",
+      "title": "Jungle War Machines 1.1.0-alpha.6 (Alpha)",
+      "body": "Units now deselect when they accept a right-click or command-ring order. If only part of a group can act, the other units stay selected so you can give them a different order. To queue another waypoint, reselect the unit or recall its control group first.\n\nIn Forward Operating Base, select an engineer, choose a facility, and click a site inside the marked construction yard. On uneven ground, the engineer walks to the site, levels it, and then builds. If a site is too steep or outside the yard, the placement message tells you where to try next. You can choose another spot with the same engineer.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
+    },
+    {
       "id": "release-467790807",
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.5 (Alpha)",
@@ -92,6 +98,7 @@
     "v0.8.1-dev.157",
     "v0.8.1-dev.158",
     "v1.1.0-alpha.1",
-    "v1.1.0-alpha.5"
+    "v1.1.0-alpha.5",
+    "v1.1.0-alpha.6"
   ]
 }
