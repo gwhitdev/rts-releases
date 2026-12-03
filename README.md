@@ -4,6 +4,8 @@ Jungle War Machines is a single-player real-time strategy game for Windows. Comm
 
 **[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v1.1.0-alpha.1/Jungle-War-Machines-1.1.0-alpha.1-x64-setup-1.1.1.msi)** · Game **1.1.0-alpha.1** · Setup **1.1.1**
 
+[Privacy policy](PRIVACY.md)
+
 ## Install and play
 
 1. Run the MSI and choose **Install**. Select the Start menu or desktop shortcut you want.
