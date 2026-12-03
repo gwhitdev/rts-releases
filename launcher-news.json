@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-468465324",
+      "date": "2026-12-03",
+      "title": "Jungle War Machines 1.1.0-alpha.9 (Alpha)",
+      "body": "Forward Operating Base is now the only available operation in this Alpha preview. Its checkpoints remain available from the main menu.\r\n\r\nMap Maker and Field Guide now show Coming soon.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-467898461",
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.8 (Alpha)",
@@ -113,6 +119,7 @@
     "v1.1.0-alpha.5",
     "v1.1.0-alpha.6",
     "v1.1.0-alpha.7",
-    "v1.1.0-alpha.8"
+    "v1.1.0-alpha.8",
+    "v1.1.0-alpha.9"
   ]
 }
