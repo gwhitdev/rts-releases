@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-467790807",
+      "date": "2026-12-03",
+      "title": "Jungle War Machines 1.1.0-alpha.5 (Alpha)",
+      "body": "The Windows launcher has a new home for Play, update status and the latest news. The Windows x64 installer updates the launcher for players who installed an earlier alpha.\n\nChoose Land from the helicopter command ring, then click the battlefield. If the spot is blocked, the game marks a nearby safe touchdown site. Friendly units clear the pad and resume their orders afterward. Huey and Cobra flight now shows the skids taking weight during touchdown and unloading at liftoff. Landings leave tracks in soft ground, and rain collects in worn ground.\n\nSensors distinguish thermal sightings from approximate radar contacts. The Forward Operating Base has more construction options and a larger battlefield. Engineers can approach damaged units before repairing them, and friendly transports can recover the scout. The update also adds revised vehicle models and recoil, new combat sounds, a mission score, and separate music volume controls.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
+    },
+    {
       "id": "release-466647170",
       "date": "2026-12-02",
       "title": "Jungle War Machines 1.1.0-alpha.1 (Alpha)",
@@ -85,6 +91,7 @@
     "v0.8.0-rc.9.1",
     "v0.8.1-dev.157",
     "v0.8.1-dev.158",
-    "v1.1.0-alpha.1"
+    "v1.1.0-alpha.1",
+    "v1.1.0-alpha.5"
   ]
 }
