@@ -1,29 +1,26 @@
 # Jungle War Machines
 
-Jungle War Machines is a single-player real-time strategy game for Windows. Command infantry, recon walkers and Huey helicopters across four jungle operations.
+Jungle War Machines is a single-player real-time strategy game for Windows. Command infantry, recon walkers and Huey helicopters in a jungle theatre.
 
-**[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v1.1.0-alpha.1/Jungle-War-Machines-1.1.0-alpha.1-x64-setup-1.1.1.msi)** · Game **1.1.0-alpha.1** · Setup **1.1.1**
+**[Download the Windows x64 installer](https://github.com/gwhitdev/rts-releases/releases/download/v1.1.0-alpha.10/Jungle-War-Machines-1.1.0-alpha.10-x64-setup-1.1.13.msi)** · Game **1.1.0-alpha.10** · Setup **1.1.13**
 
-[Privacy policy](PRIVACY.md)
+[Alpha 10 release notes](https://github.com/gwhitdev/rts-releases/releases/tag/v1.1.0-alpha.10) · [All releases](https://github.com/gwhitdev/rts-releases/releases) · [Privacy policy](PRIVACY.md)
 
 ## Install and play
 
-1. Run the MSI and choose **Install**. Select the Start menu or desktop shortcut you want.
-2. On the final screen, select **Run Jungle War Machines** and click **Finish**. Use your shortcut the next time you play.
-3. In the game, choose **Operations**, select a mission and click **Open operation**.
+1. Run the MSI, choose **Install**, and select the Start menu or desktop shortcuts you want.
+2. Select **Run Jungle War Machines** on the final screen and click **Finish**. Use the **Jungle War Machines** shortcut for future sessions.
+3. In the game, open **Operations** and select **Forward Operating Base**.
 
-| Operation | Objective |
-| --- | --- |
-| The Broken Frontier | Explore from the firebase with a recon walker and infantry. Use your engineer to repair the damaged bridge. |
-| Forward Operating Base | Build defenses at the base and bring the missing scout home. |
-| Across the Ford | Lead an infantry section across the river and clear the patrol on the east bank. |
-| Valkyrie Flight | Pick up a downed aviator by Huey and fly him back to the offshore patrol boat. |
+Forward Operating Base is the playable operation in the current alpha. Build up the base's defences and bring the missing scout home. You can also open its checkpoints from the main menu.
+
+Alpha 10 brings the tactical map, unit status, radio transcript and orders into the right-hand sidebar. Select a unit to follow its radio traffic, or choose **All sources** to follow the whole field.
 
 ## Update an existing installation
 
-Run the MSI and choose **Upgrade** to get the current launcher. Open **Settings → Open Updates** in the game, choose **Alpha releases**, and click **Check now**. If automatic downloads are off, click **Download**. Close the game before applying the update. Choose **Preview / test releases** for development, beta and release-candidate builds, or **Stable releases** for final releases.
+Open **Updates** in the Jungle War Machines launcher. Select **Alpha releases**, click **Check now**, then choose **Upgrade now** or **Download for later**. Close the game before applying an update.
 
-[Release notes and previous versions](https://github.com/gwhitdev/rts-releases/releases)
+If your launcher has no **Alpha releases** option, run the Windows x64 MSI and choose **Upgrade** to update the existing installation.
 
 ## Player support
 
