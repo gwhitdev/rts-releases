@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-469022437",
+      "date": "2026-12-04",
+      "title": "Jungle War Machines 1.1.0-alpha.11 (Alpha)",
+      "body": "- Unit Orders puts transport and flight controls first. Use Board, Unboard, Land, Take off, Engine on or off, and Hover where your unit supports them. The Cobra and Cayuse can circle a point you choose. Attack Orders keeps the selected units' weapons and attack commands together.\n- Infantry keep their chosen formation during movement, queued orders and patrols. Under fire, soldiers can take cover and rejoin once the route back is clear. Formations carry over when you save and reload.\n- Helicopters kick up dust as the skids settle. The rotor wash from Valkyrie Flight now appears in other helicopter operations.\n- Boarding no longer triggers the full navigation rebuild that could stall play. Landing previews show where the helicopter will touch down or explain why the site is blocked.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-468527548",
       "date": "2026-12-04",
       "title": "Jungle War Machines 1.1.0-alpha.10 (Alpha)",
@@ -123,6 +129,7 @@
     "v0.8.1-dev.158",
     "v1.1.0-alpha.1",
     "v1.1.0-alpha.10",
+    "v1.1.0-alpha.11",
     "v1.1.0-alpha.5",
     "v1.1.0-alpha.6",
     "v1.1.0-alpha.7",
