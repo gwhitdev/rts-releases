@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-469336791",
+      "date": "2026-12-04",
+      "title": "Jungle War Machines 1.1.0-alpha.12 (Alpha)",
+      "body": "Jungle War Machines Alpha 12\n\n- The Recon Walker now updates only the affected navigation cells when it moves to level ground for a pickup.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-469022437",
       "date": "2026-12-04",
       "title": "Jungle War Machines 1.1.0-alpha.11 (Alpha)",
@@ -130,6 +136,7 @@
     "v1.1.0-alpha.1",
     "v1.1.0-alpha.10",
     "v1.1.0-alpha.11",
+    "v1.1.0-alpha.12",
     "v1.1.0-alpha.5",
     "v1.1.0-alpha.6",
     "v1.1.0-alpha.7",
