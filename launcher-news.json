@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-468527548",
+      "date": "2026-12-04",
+      "title": "Jungle War Machines 1.1.0-alpha.10 (Alpha)",
+      "body": "The tactical map, unit instruments and orders now share a right-hand sidebar. Select a unit to follow its radio traffic, switch to All sources to hear the whole field, or click a unit name in the transcript to select it.\r\n\r\nMore orders lets you browse command categories in the same panel. The Orders shortcut also uses the sidebar. Health, fuel and ammunition update as you play, with separate sectors for ammunition types and a flash when a reserve runs low.\r\n\r\nThe compact top bar puts the operation briefing, base controls and menu within reach.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-468465324",
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.9 (Alpha)",
@@ -116,6 +122,7 @@
     "v0.8.1-dev.157",
     "v0.8.1-dev.158",
     "v1.1.0-alpha.1",
+    "v1.1.0-alpha.10",
     "v1.1.0-alpha.5",
     "v1.1.0-alpha.6",
     "v1.1.0-alpha.7",
