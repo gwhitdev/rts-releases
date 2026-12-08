@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-473622161",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.18 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.18 is a preview build.\n\n- Mission Maker is the first menu entry: the game menu now opens on Mission Maker, which replaces the old Operations entry. Load a saved checkpoint from the Load entry as before.\n- Launcher first: opening Jungle War Machines from the Start menu or desktop shows the launcher. Press Play to start the game.\n- Includes everything from 1.1.0-dev.17: smoother large battles, the canopy warm-up on the loading screen, and visual fog of war switched off for now.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-473591668",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.17 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-11-13",
       "title": "Jungle War Machines 0.8.0-rc.8 (Preview)",
       "body": "Terrain, uniforms and jungle foliage have updated textures and lighting."
-    },
-    {
-      "id": "release-444572328",
-      "date": "2026-11-13",
-      "title": "Jungle War Machines 0.8.0-rc.7 (Preview)",
-      "body": "Windows desktop and laptop players now use the same download. Saved games, settings and imported maps carry over when moving from the earlier laptop edition."
     }
   ],
   "release_tags": [
@@ -143,6 +143,7 @@
     "v1.1.0-alpha.7",
     "v1.1.0-alpha.8",
     "v1.1.0-alpha.9",
-    "v1.1.0-dev.17"
+    "v1.1.0-dev.17",
+    "v1.1.0-dev.18"
   ]
 }
