@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-474016316",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.21 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.21 is a preview build.\n\n- Maps that look different: generated missions now face any of eight directions, and the river's course, crossings, firebase and settlement placement, and terrain style all change from seed to seed. Three new layout families join the old ones: hold a bridgehead, take a river bank, and take high ground.\n- Real jungle again: generated missions plant full jungle canopy and undergrowth. Mission Maker has a new Jungle setting (Sparse, Normal, Dense), with Normal as the default.\n- Includes everything from 1.1.0-dev.20: the mouse pointer stays visible on mission dialogs.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-473786782",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.20 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-11-16",
       "title": "Jungle War Machines 0.8.0-rc.10 (Preview)",
       "body": "- River Front adds river crossings and bridges that shape how units move across the battlefield.\n- Grass and jungle foliage now sway in the wind."
-    },
-    {
-      "id": "release-446419174",
-      "date": "2026-11-15",
-      "title": "Jungle War Machines 0.8.0-rc.9.1 (Preview)",
-      "body": "Weather and time of day now change during missions. Units steer more smoothly and keep formation more naturally on the move. Assign engineers to build field structures and mark out where they should go."
     }
   ],
   "release_tags": [
@@ -146,6 +146,7 @@
     "v1.1.0-dev.17",
     "v1.1.0-dev.18",
     "v1.1.0-dev.19",
-    "v1.1.0-dev.20"
+    "v1.1.0-dev.20",
+    "v1.1.0-dev.21"
   ]
 }
