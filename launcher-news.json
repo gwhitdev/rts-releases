@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-474334231",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.22 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.22 is a preview build.\n\n- Choose any unit: Mission Maker now offers every ground unit for your starting force, including the engineer, gunner, biped walker, biped scout, scout car and tank, and for now the Huey and attack helicopters too.\n- Enemy difficulty: instead of setting enemy numbers, pick Recruit, Regular, Veteran or Elite. Each gives the enemy a starter force and waves of reinforcements, shown on the setup page.\n- Call in helicopters: during a mission, the new Airlift panel calls in reinforcements. A Huey lands a rifle, assault or engineer team, which climbs out before the Huey flies off the map. A heavy-lift helicopter brings a walker, biped walker, biped scout or scout car slung underneath, lowers it to the ground, releases it and climbs away. One flight at a time, with a short cooldown between calls.\n- Includes everything from 1.1.0-dev.21: maps that face any direction with new layouts, and full jungle canopy.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-474016316",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.21 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-11-17",
       "title": "Jungle War Machines 0.8.0-rc.11 (Preview)",
       "body": "The Ridgeline operation is available in this Windows Preview."
-    },
-    {
-      "id": "release-446489777",
-      "date": "2026-11-16",
-      "title": "Jungle War Machines 0.8.0-rc.10 (Preview)",
-      "body": "- River Front adds river crossings and bridges that shape how units move across the battlefield.\n- Grass and jungle foliage now sway in the wind."
     }
   ],
   "release_tags": [
@@ -147,6 +147,7 @@
     "v1.1.0-dev.18",
     "v1.1.0-dev.19",
     "v1.1.0-dev.20",
-    "v1.1.0-dev.21"
+    "v1.1.0-dev.21",
+    "v1.1.0-dev.22"
   ]
 }
