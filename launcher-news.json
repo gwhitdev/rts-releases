@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-473591668",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.17 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.17 is a preview build.\n\n- Mission Maker replaces Operations on the first game screen. Generate a mission, preview it, and cancel a slow preview at any time.\n- Launcher first: opening Jungle War Machines now shows the launcher. Press Play to start the game, or use the launcher to check for updates, change the release channel or roll back.\n- Smoother large battles: shooters on the same side share sight checks within each combat step, and a reloading unit keeps aiming with the weapon it chose instead of re-checking every frame. Big firefights hitch far less often.\n- Visual fog of war is off for now. Units are still hidden and detected by your sensors as before; only the dark map overlay is disabled.\n- Loading screen: jungle canopy transparency is prepared while the loading screen is up, so the first time trees fade around your units no longer stutters.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-469380199",
       "date": "2026-12-04",
       "title": "Jungle War Machines 1.1.0-alpha.13 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-11-13",
       "title": "Jungle War Machines 0.8.0-rc.7 (Preview)",
       "body": "Windows desktop and laptop players now use the same download. Saved games, settings and imported maps carry over when moving from the earlier laptop edition."
-    },
-    {
-      "id": "release-444491381",
-      "date": "2026-11-13",
-      "title": "Jungle War Machines 0.8.0-rc.6 (Preview)",
-      "body": "Use the Map Workshop to make maps and share them with other players. This Preview also features new jungle art and lets you check for game updates from the launcher."
     }
   ],
   "release_tags": [
@@ -142,6 +142,7 @@
     "v1.1.0-alpha.6",
     "v1.1.0-alpha.7",
     "v1.1.0-alpha.8",
-    "v1.1.0-alpha.9"
+    "v1.1.0-alpha.9",
+    "v1.1.0-dev.17"
   ]
 }
