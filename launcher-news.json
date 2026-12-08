@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-473711219",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.19 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.19 is a preview build.\n\n- Mission Maker generates a playable mission first time: pressing Generate now produces an acceptable mission almost every time (99.9% in testing, up from 84%), so you no longer need to retry with new seeds. River crossings and their approaches are shaped more reliably; no mission checks were relaxed.\n- Redesigned Mission Maker page: settings sit in a column on the left, with a large map preview, progress and messages on the right, and one main button that reads Generate or Start.\n- Better diagnostics: the game log now records Mission Maker generation attempts, loading times and how each match ends, and the launcher writes its own updater.log under %LOCALAPPDATA%\\RtsUpdater\\logs. This makes problems you report much easier to track down.\n- Includes everything from 1.1.0-dev.18: Mission Maker as the first menu entry and the launcher opening first.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-473622161",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.18 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-11-14",
       "title": "Jungle War Machines 0.8.0-rc.9 (Preview)",
       "body": "Missions now feature changing weather and lighting. Units move and change formation more smoothly. Engineers can build field structures where you mark them out on the battlefield."
-    },
-    {
-      "id": "release-444696307",
-      "date": "2026-11-13",
-      "title": "Jungle War Machines 0.8.0-rc.8 (Preview)",
-      "body": "Terrain, uniforms and jungle foliage have updated textures and lighting."
     }
   ],
   "release_tags": [
@@ -144,6 +144,7 @@
     "v1.1.0-alpha.8",
     "v1.1.0-alpha.9",
     "v1.1.0-dev.17",
-    "v1.1.0-dev.18"
+    "v1.1.0-dev.18",
+    "v1.1.0-dev.19"
   ]
 }
