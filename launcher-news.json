@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-473786782",
+      "date": "2026-12-08",
+      "title": "Jungle War Machines 1.1.0-dev.20 (Preview)",
+      "body": "Jungle War Machines 1.1.0-dev.20 is a preview build.\n\n- Mouse pointer on mission screens: the pointer no longer disappears on the Begin briefing when you start a mission, or on the end-of-mission screen. The normal Windows pointer shows while a mission dialog is open, and the battlefield pointer returns once you press Begin.\n- Includes everything from 1.1.0-dev.19: Mission Maker generates a playable mission first time, the redesigned Mission Maker page, and better diagnostics logging.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Preview / test releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-473711219",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.19 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-11-15",
       "title": "Jungle War Machines 0.8.0-rc.9.1 (Preview)",
       "body": "Weather and time of day now change during missions. Units steer more smoothly and keep formation more naturally on the move. Assign engineers to build field structures and mark out where they should go."
-    },
-    {
-      "id": "release-445521914",
-      "date": "2026-11-14",
-      "title": "Jungle War Machines 0.8.0-rc.9 (Preview)",
-      "body": "Missions now feature changing weather and lighting. Units move and change formation more smoothly. Engineers can build field structures where you mark them out on the battlefield."
     }
   ],
   "release_tags": [
@@ -145,6 +145,7 @@
     "v1.1.0-alpha.9",
     "v1.1.0-dev.17",
     "v1.1.0-dev.18",
-    "v1.1.0-dev.19"
+    "v1.1.0-dev.19",
+    "v1.1.0-dev.20"
   ]
 }
