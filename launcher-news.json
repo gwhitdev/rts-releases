@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-475069400",
+      "date": "2026-12-09",
+      "title": "Jungle War Machines 1.2.0-alpha.3 (Alpha)",
+      "body": "- Bigger forces: Mission Maker now lets you start with up to 24 units instead of 8, choose up to four of each vehicle type, and set reserve waves of up to 16 soldiers. Battles can hold up to 80 units and 10 vehicles across both sides.\n- Quieter ground vehicles: tank and scout car engines, tracks and tyres are noticeably quieter by default and fade sooner with distance, so they no longer drown out the battle. Helicopters and boats are unchanged.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-474986977",
       "date": "2026-12-09",
       "title": "Jungle War Machines 1.2.0-alpha.2 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-02",
       "title": "Jungle War Machines 0.8.1-dev.158 (Preview)",
       "body": "Select one helicopter and move the pointer across the battlefield to check a landing site before issuing a move order.\n\n- The large ring shows the helicopter’s rotor span at the pointer. A green H marks a clear touchdown point. A red × identifies a blocked point and gives the reason, such as water under the skids or trees in the rotor path.\n- Smaller symbols mark nearby touchdown points. Outside friendly sight, the pointer reports that landing is unconfirmed.\n- In Forward Operating Base, right-click a clear point near the Forward Scout and let the Huey finish its descent. The scout boards automatically when the helicopter is in reach and has a free seat.\n\nExisting Windows installations can get this update through Settings → Open Updates on the Preview channel."
-    },
-    {
-      "id": "release-466610080",
-      "date": "2026-12-02",
-      "title": "Jungle War Machines Setup 1.1.0 Alpha 1",
-      "body": "Download the Windows x64 installer\n\nSetup 1.1.0 includes the 0.8.1-dev.157 game preview and can install it offline. Choose Install on a new PC or Upgrade to move from Setup 1.0.0. Pick the Start menu or desktop shortcuts you want, then open Operations in the game to choose a mission.\n\nRun setup again to change shortcuts, reinstall the game files or remove the game. Your saved games and settings stay in your Windows profile."
     }
   ],
   "release_tags": [
@@ -150,6 +150,7 @@
     "v1.1.0-dev.21",
     "v1.1.0-dev.22",
     "v1.2.0-alpha.1",
-    "v1.2.0-alpha.2"
+    "v1.2.0-alpha.2",
+    "v1.2.0-alpha.3"
   ]
 }
