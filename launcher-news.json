@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-474986977",
+      "date": "2026-12-09",
+      "title": "Jungle War Machines 1.2.0-alpha.2 (Alpha)",
+      "body": "- Large squads finish their moves: when a big group of soldiers files past an obstacle, the soldiers at the back now wait their turn while the squad ahead is still moving, instead of giving up and standing still. A squad that is truly stuck still stops and asks for a new order.\n- Soldiers whose move order is stopped no longer show as still moving.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-474508427",
       "date": "2026-12-09",
       "title": "Jungle War Machines 1.2.0-alpha.1 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-02",
       "title": "Jungle War Machines Setup 1.1.0 Alpha 1",
       "body": "Download the Windows x64 installer\n\nSetup 1.1.0 includes the 0.8.1-dev.157 game preview and can install it offline. Choose Install on a new PC or Upgrade to move from Setup 1.0.0. Pick the Start menu or desktop shortcuts you want, then open Operations in the game to choose a mission.\n\nRun setup again to change shortcuts, reinstall the game files or remove the game. Your saved games and settings stay in your Windows profile."
-    },
-    {
-      "id": "release-466429205",
-      "date": "2026-12-02",
-      "title": "Jungle War Machines 0.8.1-dev.157 (Preview)",
-      "body": "Download Jungle War Machines for Windows x64 · Setup 1.1.0\n\nThis preview adds a command ring for giving orders on the battlefield. The orders depend on the unit you select. A rifleman, for example, can throw a grenade from the Fire menu.\nFirst time playing\n\nRun the installer and choose Install. On the final screen, select Run Jungle War Machines and click Finish. Open Operations to choose your mission.\nAlready playing\n\nIn Jungle War Machines, open Settings → Open Updates, choose Preview / test releases, and click Check now. If automatic downloads are off, click Download. Close the game before applying the update."
     }
   ],
   "release_tags": [
@@ -149,6 +149,7 @@
     "v1.1.0-dev.20",
     "v1.1.0-dev.21",
     "v1.1.0-dev.22",
-    "v1.2.0-alpha.1"
+    "v1.2.0-alpha.1",
+    "v1.2.0-alpha.2"
   ]
 }
