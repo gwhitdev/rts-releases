@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-475266573",
+      "date": "2026-12-09",
+      "title": "Jungle War Machines 1.2.0-alpha.4 (Alpha)",
+      "body": "- Starting force of up to 20: Mission Maker now lets you start a mission with up to 20 units of your own.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-475069400",
       "date": "2026-12-09",
       "title": "Jungle War Machines 1.2.0-alpha.3 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-02",
       "title": "Jungle War Machines 1.1.0-alpha.1 (Alpha)",
       "body": "Choose Alpha releases in Settings → Open Updates to get Alpha updates. Open Latest news to read release notes and announcements, including the last news downloaded when you’re offline.\n\nThis Alpha includes the Preview’s helicopter landing guides. Move the pointer over the battlefield to see whether your helicopter can touch down at that spot.\n\nIf you’re using an older launcher without an Alpha option, run the Windows installer and choose Upgrade.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
-    },
-    {
-      "id": "release-466628633",
-      "date": "2026-12-02",
-      "title": "Jungle War Machines 0.8.1-dev.158 (Preview)",
-      "body": "Select one helicopter and move the pointer across the battlefield to check a landing site before issuing a move order.\n\n- The large ring shows the helicopter’s rotor span at the pointer. A green H marks a clear touchdown point. A red × identifies a blocked point and gives the reason, such as water under the skids or trees in the rotor path.\n- Smaller symbols mark nearby touchdown points. Outside friendly sight, the pointer reports that landing is unconfirmed.\n- In Forward Operating Base, right-click a clear point near the Forward Scout and let the Huey finish its descent. The scout boards automatically when the helicopter is in reach and has a free seat.\n\nExisting Windows installations can get this update through Settings → Open Updates on the Preview channel."
     }
   ],
   "release_tags": [
@@ -151,6 +151,7 @@
     "v1.1.0-dev.22",
     "v1.2.0-alpha.1",
     "v1.2.0-alpha.2",
-    "v1.2.0-alpha.3"
+    "v1.2.0-alpha.3",
+    "v1.2.0-alpha.4"
   ]
 }
