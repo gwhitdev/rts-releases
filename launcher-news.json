@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-474508427",
+      "date": "2026-12-09",
+      "title": "Jungle War Machines 1.2.0-alpha.1 (Alpha)",
+      "body": "The first Alpha of 1.2.0. It brings Mission Maker and everything from the recent preview builds into the Alpha channel, together with heavier, more physical scout walkers.\nWalkers\n\n- Weighty walker fire: scout walkers' heavy machine guns now have a full, rolling report that carries across the battlefield. Each burst rocks the chassis and climbs the barrels. The turret twists towards the side of the gun that fired, and the legs stay planted while the body takes the recoil.\n- Drop-in landings: walkers that start a mission or are deployed drop in from just above the ground. They land with dust and a heavy thud, and their legs flex to absorb the impact before they settle.\n- Muzzle flashes on the muzzles: walker muzzle flashes now appear exactly at the tip of the barrel that fired, even while the turret turns or the barrels recoil.\nMission Maker\n\n- Mission Maker replaces Operations as the first entry in the game menu. Generate a mission, preview it, and cancel a slow preview at any time. Load a saved checkpoint from the Load entry as before.\n- A playable mission first time: Generate now produces an acceptable mission almost every time, so you no longer need to retry with new seeds.\n- Redesigned page: settings sit in a column on the left, with a large map preview, progress and messages on the right, and one main button that reads Generate or Start.\n- Maps that look different: generated missions face any of eight directions, and the river, crossings, firebase, settlement and terrai…"
+    },
+    {
       "id": "release-474334231",
       "date": "2026-12-08",
       "title": "Jungle War Machines 1.1.0-dev.22 (Preview)",
@@ -114,12 +120,6 @@
       "date": "2026-12-02",
       "title": "Jungle War Machines 0.8.1-dev.157 (Preview)",
       "body": "Download Jungle War Machines for Windows x64 · Setup 1.1.0\n\nThis preview adds a command ring for giving orders on the battlefield. The orders depend on the unit you select. A rifleman, for example, can throw a grenade from the Fire menu.\nFirst time playing\n\nRun the installer and choose Install. On the final screen, select Run Jungle War Machines and click Finish. Open Operations to choose your mission.\nAlready playing\n\nIn Jungle War Machines, open Settings → Open Updates, choose Preview / test releases, and click Check now. If automatic downloads are off, click Download. Close the game before applying the update."
-    },
-    {
-      "id": "release-448694218",
-      "date": "2026-11-17",
-      "title": "Jungle War Machines 0.8.0-rc.11 (Preview)",
-      "body": "The Ridgeline operation is available in this Windows Preview."
     }
   ],
   "release_tags": [
@@ -148,6 +148,7 @@
     "v1.1.0-dev.19",
     "v1.1.0-dev.20",
     "v1.1.0-dev.21",
-    "v1.1.0-dev.22"
+    "v1.1.0-dev.22",
+    "v1.2.0-alpha.1"
   ]
 }
