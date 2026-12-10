@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-477233758",
+      "date": "2026-12-10",
+      "title": "Jungle War Machines 1.2.2-alpha.1 (Alpha)",
+      "body": "Jungle War Machines 1.2.2 Alpha 1\n\n- Build machine-gun and mortar weapon bays into completed trenches in Mission Maker. The Engineer build menus now explain where to place them.\n- Extend a trench by pointing at the open ramp mouth.\n- Open airlift and reinforcements from the Resupply dropdown at the top of the battlefield.\n- Create missions and resume saved missions directly from Mission Maker.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-476701047",
       "date": "2026-12-10",
       "title": "Jungle War Machines 1.2.0-alpha.5 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.6 (Alpha)",
       "body": "Units now deselect when they accept a right-click or command-ring order. If only part of a group can act, the other units stay selected so you can give them a different order. To queue another waypoint, reselect the unit or recall its control group first.\n\nIn Forward Operating Base, select an engineer, choose a facility, and click a site inside the marked construction yard. On uneven ground, the engineer walks to the site, levels it, and then builds. If a site is too steep or outside the yard, the placement message tells you where to try next. You can choose another spot with the same engineer.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
-    },
-    {
-      "id": "release-467790807",
-      "date": "2026-12-03",
-      "title": "Jungle War Machines 1.1.0-alpha.5 (Alpha)",
-      "body": "The redesigned Windows launcher puts Play, updates and Latest news in one place. If you’re on an earlier Alpha, run the Windows installer to get the new launcher.\n\nChoose Land from a helicopter’s command ring, then pick a spot on the battlefield. If it’s blocked, the game marks a nearby landing spot and friendly units clear the way before resuming their orders. Watch the Huey and Cobra settle onto their skids and leave tracks on soft ground, where rain can collect.\n\nIn Forward Operating Base, build more kinds of defenses on a larger battlefield. Engineers move into reach before repairing damaged units, and friendly transports can pick up the scout.\n\nSee heat sightings and approximate radar contacts separately. This Alpha also updates vehicle models and recoil, adds new combat sounds and a mission score, and gives music its own volume control.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
     }
   ],
   "release_tags": [
@@ -153,6 +153,7 @@
     "v1.2.0-alpha.2",
     "v1.2.0-alpha.3",
     "v1.2.0-alpha.4",
-    "v1.2.0-alpha.5"
+    "v1.2.0-alpha.5",
+    "v1.2.2-alpha.1"
   ]
 }
