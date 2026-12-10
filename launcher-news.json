@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-476701047",
+      "date": "2026-12-10",
+      "title": "Jungle War Machines 1.2.0-alpha.5 (Alpha)",
+      "body": "Mission Maker\n\n- The battlefield prepares its first rendered frames before the briefing and simulation begin.\n- Generated missions now use your saved render scale and edge smoothing.\n- Visibility checks skip foliage sampling when it cannot affect detection.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-475266573",
       "date": "2026-12-09",
       "title": "Jungle War Machines 1.2.0-alpha.4 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.5 (Alpha)",
       "body": "The redesigned Windows launcher puts Play, updates and Latest news in one place. If you’re on an earlier Alpha, run the Windows installer to get the new launcher.\n\nChoose Land from a helicopter’s command ring, then pick a spot on the battlefield. If it’s blocked, the game marks a nearby landing spot and friendly units clear the way before resuming their orders. Watch the Huey and Cobra settle onto their skids and leave tracks on soft ground, where rain can collect.\n\nIn Forward Operating Base, build more kinds of defenses on a larger battlefield. Engineers move into reach before repairing damaged units, and friendly transports can pick up the scout.\n\nSee heat sightings and approximate radar contacts separately. This Alpha also updates vehicle models and recoil, adds new combat sounds and a mission score, and gives music its own volume control.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
-    },
-    {
-      "id": "release-466647170",
-      "date": "2026-12-02",
-      "title": "Jungle War Machines 1.1.0-alpha.1 (Alpha)",
-      "body": "Choose Alpha releases in Settings → Open Updates to get Alpha updates. Open Latest news to read release notes and announcements, including the last news downloaded when you’re offline.\n\nThis Alpha includes the Preview’s helicopter landing guides. Move the pointer over the battlefield to see whether your helicopter can touch down at that spot.\n\nIf you’re using an older launcher without an Alpha option, run the Windows installer and choose Upgrade.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
     }
   ],
   "release_tags": [
@@ -152,6 +152,7 @@
     "v1.2.0-alpha.1",
     "v1.2.0-alpha.2",
     "v1.2.0-alpha.3",
-    "v1.2.0-alpha.4"
+    "v1.2.0-alpha.4",
+    "v1.2.0-alpha.5"
   ]
 }
