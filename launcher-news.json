@@ -2,6 +2,12 @@
   "schema": 1,
   "posts": [
     {
+      "id": "release-478229157",
+      "date": "2026-12-11",
+      "title": "Jungle War Machines 1.2.4-alpha.1 (Alpha)",
+      "body": "Jungle War Machines 1.2.4 Alpha 1\n\n- Starting infantry arrive by Huey, and Skycranes lower heavy vehicles onto prepared sites. Camera controls stay available during insertion, and landed units can act while the remaining aircraft arrive.\n- Selected units stay selected after orders. Ctrl plus any digit saves a squad, and engineer and specialist actions are easier to reach.\n- Engineers can resume unfinished structures and prepare uneven dry terrain, including sites in the fog of war. Rivers remain excluded from ordinary construction.\n- Infantry can traverse trenches and climb completed sandbag walls in both directions. Traversal orders can resume from checkpoints.\n- Opponents scout and react to observed threats. Wounded units can disengage.\n- Infantry now face their path when leaving a Huey and settle into a grounded stance after transport.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Updates in the Jungle War Machines launcher. Choose Alpha releases and click Check now. Choose Upgrade now or Download for later."
+    },
+    {
       "id": "release-477233758",
       "date": "2026-12-10",
       "title": "Jungle War Machines 1.2.2-alpha.1 (Alpha)",
@@ -114,12 +120,6 @@
       "date": "2026-12-03",
       "title": "Jungle War Machines 1.1.0-alpha.7 (Alpha)",
       "body": "Engineers can now build the same field facilities in every operation. Select an engineer, choose a design, and pick a visible, reachable site. Engineers level workable slopes before construction. The placement preview explains what to change when a site is blocked.\n\nSquad assignment, patrol orders, and mobile contact reports now work across operations. Squad assignments and contact reports carry over when you save and reload. Passenger helicopters can land automatically at clear destinations, including during Valkyrie Flight. Gunships keep their explicit Land order.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
-    },
-    {
-      "id": "release-467851200",
-      "date": "2026-12-03",
-      "title": "Jungle War Machines 1.1.0-alpha.6 (Alpha)",
-      "body": "Units now deselect when they accept a right-click or command-ring order. If only part of a group can act, the other units stay selected so you can give them a different order. To queue another waypoint, reselect the unit or recall its control group first.\n\nIn Forward Operating Base, select an engineer, choose a facility, and click a site inside the marked construction yard. On uneven ground, the engineer walks to the site, levels it, and then builds. If a site is too steep or outside the yard, the placement message tells you where to try next. You can choose another spot with the same engineer.\nFirst time playing\n\nDownload Jungle War Machines for Windows x64. Run the installer, then choose a mission in Operations.\nAlready playing\n\nOpen Settings > Open Updates in Jungle War Machines. Choose Alpha releases and click Check now. Close the game before applying the update."
     }
   ],
   "release_tags": [
@@ -154,6 +154,7 @@
     "v1.2.0-alpha.3",
     "v1.2.0-alpha.4",
     "v1.2.0-alpha.5",
-    "v1.2.2-alpha.1"
+    "v1.2.2-alpha.1",
+    "v1.2.4-alpha.1"
   ]
 }
